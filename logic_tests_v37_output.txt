@@ -1,0 +1,94 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+PASS  keys of the six in-sample budgets are distinct
+PASS  0.965 and 0.955 do not collide with 0.97/0.96/0.95
+PASS  held-out budgets are a subset of the in-sample budgets
+PASS  threshold rule at eps* = 0.965: ceil(eps*n) pass and eps1 >= eps*
+PASS  threshold rule at eps* = 0.96: ceil(eps*n) pass and eps1 >= eps*
+PASS  threshold rule at eps* = 0.955: ceil(eps*n) pass and eps1 >= eps*
+PASS  two_stage UL equals the published two-stage scan (trial 0)
+PASS  two_stage achieved eps equals eps1 for an in-sample threshold (trial 0)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 0)
+PASS  lost signal is a subset of removed signal (trial 0)
+PASS  two_stage UL equals the published two-stage scan (trial 1)
+PASS  two_stage achieved eps equals eps1 for an in-sample threshold (trial 1)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 1)
+PASS  lost signal is a subset of removed signal (trial 1)
+PASS  two_stage UL equals the published two-stage scan (trial 2)
+PASS  two_stage achieved eps equals eps1 for an in-sample threshold (trial 2)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 2)
+PASS  lost signal is a subset of removed signal (trial 2)
+PASS  held-out threshold is a value of the calibration sample
+PASS  held-out achieved eps can differ from the target (shifted evaluation sample)
+PASS  G0 passes on the published v3.6 rows themselves (900 rows)
+PASS  G0 covers the lost-signal location keys
+PASS  G0 fails on a 1e-8 relative change of one value
+PASS  G0 fails on a changed in-band lost weight
+PASS  G0 fails on a changed threshold
+PASS  G0 fails with a missing seed
+PASS  G0 fails when a stage-1 threshold t1 changes by 5e-10 (exact comparison)
+PASS  G0 fails when t1 moves by one floating-point step
+PASS  G0 fails when t1 is NaN
+PASS  t1 is compared exactly, not with the relative tolerance
+PASS  G0 fails when a computed UL is NaN
+PASS  G0 fails on a finite/infinite mismatch
+PASS  G0 fails when a finite UL in the reference CSV is replaced by NaN
+PASS  G0 fails when a reference value is missing
+G0: FAIL
+G0 FAILED (0 mismatches, seeds_ok=True, rows=0); details in v37_g0_failure.json. Seeds 150-249 not run. Overall verdict: NOT EVALUATED (code failure)
+PASS  registered run exits with a failure code (2) when G0 fails
+PASS  registered run never maps seeds 150-249 after a G0 failure
+PASS  G0 failure details are written (gate, row count, verdict)
+PASS  no registered output is written after a G0 failure
+G0 (0 rows): FAIL; mismatches 0; max rel dev 0.0e+00; 0.0 s
+PASS  --closure exits with code 2 when G0 fails
+PASS  --closure writes the G0 failure JSON
+PASS  --closure maps only seeds 100-149
+PASS  G1 passes on a consistent input
+PASS  G1 fails when eps1 < eps*
+PASS  G1 fails when f_fit is not ordered
+PASS  G1 fails when the in-sample bound is violated
+PASS  G1 fails when the held-out bound is violated
+PASS  G1 fails when scan1w deviates
+PASS  G1 fails when a held-out ell is outside [0, 1]
+PASS  G1 fails when a held-out threshold is not from the calibration sample
+PASS  G1 fails when calibration seeds overlap evaluation seeds
+PASS  G1 fails when calibration seeds overlap published seeds
+PASS  G1 accepts eps1 exactly equal to eps*
+PASS  G1 fails when a held-out UL is NaN (bound not finite)
+PASS  G1 fails when scan1w deviation is NaN
+PASS  G2 passes with 2/50 at the ceiling
+PASS  G2 fails with 3/50 at the ceiling (in-sample)
+PASS  G2 fails with 3/50 at the ceiling (held-out)
+PASS  all predictions confirmed on a passing input
+PASS  verdict SUPPORTED when C1-C4 confirmed
+PASS  tie on the C2 margin (1.005) is REFUTED
+PASS  tie on the C3 margin (1.01) is REFUTED
+PASS  tie on the S2 margin (0.5) is REFUTED
+PASS  tie on the S3 margin (0.5) is REFUTED
+PASS  tie on the S4 margin (1.01) is REFUTED
+PASS  tie on the S5 margin (0.3) is REFUTED
+PASS  tie on the S6 margin (0.002) is REFUTED
+PASS  tie on the S6 margin (-0.002) is REFUTED
+PASS  tie on the D1 margin (1.003) is REFUTED
+PASS  C4 at exactly 0.965 is CONFIRMED (criterion >=)
+PASS  C4 below 0.965 is REFUTED
+PASS  C1 refuted on a tie inside the scan
+PASS  C1 refuted on a reversal inside the scan
+PASS  S1 refuted on a tie inside the scan
+PASS  D2 refuted when one held-out budget misses by 0.0055
+PASS  C2 refuted alone -> PARTIAL
+PASS  C4 refuted alone -> PARTIAL
+PASS  C2 and C3 refuted -> NOT SUPPORTED
+PASS  S2 refuted does not change a SUPPORTED verdict
+PASS  non-finite Core input -> INDETERMINATE
+PASS  undefined pooled share -> S1 NOT EVALUABLE, verdict unchanged
+PASS  gate failure -> NOT EVALUATED
+PASS  ceiling failure -> INDETERMINATE
+PASS  means are rounded to 10 decimals before comparison
+
+83/83 logic tests passed

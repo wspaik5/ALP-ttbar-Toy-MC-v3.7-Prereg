@@ -1,0 +1,119 @@
+{
+ "0": {
+  "signal_in_band_fraction": 0.04087,
+  "0.98": {
+   "t1": -3.2,
+   "eps1": 0.98043,
+   "f_fit": 0.4856,
+   "inband_share_removed": 0.9827
+  },
+  "0.97": {
+   "t1": -2.82,
+   "eps1": 0.97013,
+   "f_fit": 0.2729,
+   "inband_share_removed": 0.9211
+  },
+  "0.965": {
+   "t1": -2.56,
+   "eps1": 0.96515,
+   "f_fit": 0.2003,
+   "inband_share_removed": 0.8789
+  },
+  "0.96": {
+   "t1": -2.4,
+   "eps1": 0.96063,
+   "f_fit": 0.1439,
+   "inband_share_removed": 0.8559
+  },
+  "0.955": {
+   "t1": -2.12,
+   "eps1": 0.95528,
+   "f_fit": 0.092,
+   "inband_share_removed": 0.8152
+  },
+  "0.95": {
+   "t1": -1.74,
+   "eps1": 0.95007,
+   "f_fit": 0.0542,
+   "inband_share_removed": 0.7669
+  }
+ },
+ "200": {
+  "signal_in_band_fraction": 0.04087,
+  "0.98": {
+   "t1": -3.1,
+   "eps1": 0.98043,
+   "f_fit": 0.5062,
+   "inband_share_removed": 0.9462
+  },
+  "0.97": {
+   "t1": -2.7,
+   "eps1": 0.97035,
+   "f_fit": 0.3231,
+   "inband_share_removed": 0.8598
+  },
+  "0.965": {
+   "t1": -2.5,
+   "eps1": 0.96524,
+   "f_fit": 0.253,
+   "inband_share_removed": 0.8145
+  },
+  "0.96": {
+   "t1": -2.28,
+   "eps1": 0.96023,
+   "f_fit": 0.1972,
+   "inband_share_removed": 0.7714
+  },
+  "0.955": {
+   "t1": -2.16,
+   "eps1": 0.95521,
+   "f_fit": 0.1501,
+   "inband_share_removed": 0.746
+  },
+  "0.95": {
+   "t1": -1.96,
+   "eps1": 0.95014,
+   "f_fit": 0.1098,
+   "inband_share_removed": 0.7125
+  }
+ },
+ "400": {
+  "signal_in_band_fraction": 0.04087,
+  "0.98": {
+   "t1": -3.04,
+   "eps1": 0.98064,
+   "f_fit": 0.5303,
+   "inband_share_removed": 0.9106
+  },
+  "0.97": {
+   "t1": -2.58,
+   "eps1": 0.97041,
+   "f_fit": 0.3532,
+   "inband_share_removed": 0.8164
+  },
+  "0.965": {
+   "t1": -2.46,
+   "eps1": 0.96515,
+   "f_fit": 0.287,
+   "inband_share_removed": 0.7723
+  },
+  "0.96": {
+   "t1": -2.28,
+   "eps1": 0.96045,
+   "f_fit": 0.2366,
+   "inband_share_removed": 0.7322
+  },
+  "0.955": {
+   "t1": -2.1,
+   "eps1": 0.95528,
+   "f_fit": 0.19,
+   "inband_share_removed": 0.6959
+  },
+  "0.95": {
+   "t1": -2.0,
+   "eps1": 0.95053,
+   "f_fit": 0.1526,
+   "inband_share_removed": 0.6726
+  }
+ }
+}
